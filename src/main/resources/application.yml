@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: reward-management-service
+
+  profiles:
+    active: local
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    org.springframework: INFO
+    com.capgemini: DEBUG
+
+reward:
+  rules:
+    minimum-amount: 50
+    first-threshold: 100
+    first-threshold-points: 1
+    second-threshold-points: 2
